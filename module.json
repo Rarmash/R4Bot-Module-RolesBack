@@ -1,0 +1,13 @@
+﻿{
+  "id": "rolesback",
+  "name": "RolesBack",
+  "version": "1.0.0",
+  "entrypoint": "cog",
+  "description": "Restore member roles after rejoin for R4Bot.",
+  "author": "Rarmash",
+  "min_core_version": "2.0",
+  "required_settings": [],
+  "required_services": [
+    "firebase"
+  ]
+}
